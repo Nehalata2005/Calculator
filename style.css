@@ -1,0 +1,76 @@
+* {
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display";
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Calculator body */
+.iphone-calculator {
+  width: 320px;
+  padding: 20px;
+  background: black;
+  border-radius: 30px;
+}
+
+/* Display */
+.display {
+  height: 100px;
+  color: white;
+  font-size: 64px;
+  text-align: right;
+  padding: 20px 10px;
+  overflow: hidden;
+}
+
+/* Buttons grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-gap: 12px;
+}
+
+/* Base button */
+.btn {
+  height: 65px;
+  border-radius: 50%;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* Colors */
+.dark {
+  background: #333;
+  color: white;
+}
+
+.gray {
+  background: #a5a5a5;
+  color: black;
+}
+
+.orange {
+  background: #ff9f0a;
+  color: white;
+}
+
+/* Zero button */
+.zero {
+  grid-column: span 2;
+  border-radius: 40px;
+  text-align: left;
+  padding-left: 25px;
+}
+
+/* Tap effect */
+.btn:active {
+  opacity: 0.6;
+}
